@@ -30,7 +30,7 @@ CollabSync is a modern, real-time collaborative Kanban board application designe
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/Aditya19110/collabsync.git
+    git clone https://github.com/vedikalohiya/CollabSync
     cd collabsync
     ```
 
