@@ -1,0 +1,117 @@
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.yarn-integrity
+package-lock.json
+yarn.lock
+.pnpm-debug.log*
+# ============================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+backend/.env
+backend/.env.local
+# ============================================
+/build
+/dist
+/.cache
+.parcel-cache
+out/
+.next/
+# ============================================
+/node_modules
+/.pnp
+.pnp.js
+# ============================================
+backend/node_modules
+backend/dist
+backend/build
+backend/.cache
+
+# ============================================
+
+/coverage
+*.coverage
+.nyc_output
+.jest/
+
+# ============================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# ============================================
+
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ============================================
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+
+tmp/
+temp/
+*.tmp
+.temp/
+
+# ============================================
+
+uploads/
+backend/uploads/
+public/uploads/
+
+# ============================================
+
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+
+.vercel
+.netlify
+.firebase/
+.serverless/
+
+# ============================================
+
+*.bak
+*.orig
+*.rej
+.eslintcache
+.stylelintcache
+
+# ============================================
+
+!.gitkeep
+!.env.example
